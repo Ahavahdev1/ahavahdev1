@@ -1,7 +1,7 @@
 <div align="center">
 
 # 🌌 Bruno Loureiro Desidera (`Ahavahdev1`)
-### **Autonomous AI Systems Architect & Computational Frontier Researcher**
+### **Autonomous AI Systems Architect & Computational Frontier Researcher | Quantum-Inspired Optimization (QIO)**
 *Foundations in Computer Science (Harvard CS50) • Non-Equilibrium Physics & Extremal Combinatorics • Autonomous Cognitive Kernels*
 
 ---
