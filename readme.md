@@ -11,18 +11,17 @@ Developer of the **MEA (Modular Evolution Agent)** architecture suite — an ori
 
 ---
 
-## 🔬 MEA Core: Research Tracks & Breakthroughs
+🔬 MEA Core: Research Tracks & Breakthroughs
 
 The MEA Core architecture bridges native-machine performance execution with heuristic algorithms inspired by complex systems physics:
 
-┌─────────────────────────────────────────────────────────────────────────────────┐
-│                           MEA CORE COGNITIVE SUITE                              │
-├───────────────────────┬─────────────────────────┬───────────────────────────────┤
-│ RAMSEY TOPOLOGY       │ HOPFIELD & Q-RAG        │ NON-EQUILIBRIUM & QCD         │
-│ Bi-Circulant Möbius   │ Modern Dense Hopfield   │ Schwinger String Breaking     │
-│ Parallel Tempering    │ Log-Sum-Exp Attention   │ Dissipative Adaptation        │
-│ K_43 Plateau Breaks   │ Gauge Symmetry Repair   │ Autocatalytic RAF Nets        │
-└───────────────────────┴─────────────────────────┴───────────────────────────────┘
+| 🔮 Ramsey Topology | 🧠 Hopfield & Q-RAG | ⚛️ Non-Equilibrium & QCD |
+| :--- | :--- | :--- |
+| **Bi-Circulant Möbius**<br>Construction in $K_{43}$ ($N_1=21, N_2=22$) | **Modern Dense Hopfield**<br>Log-Sum-Exp Attention mechanisms | **Schwinger String Breaking**<br>1D Confinement & vacuum creation |
+| **Parallel Tempering**<br>Glassy-space over 962k cliques | **Gauge Symmetry Repair**<br>Robust attractor dynamics | **Dissipative Adaptation**<br>England’s non-linear polymers |
+| **$K_{43}$ Plateau Breaks**<br>Stochastic gene mapping | **Q-RAG Spectral Vaccine**<br>High-entropy query recovery | **Autocatalytic RAF Nets**<br>Eigen's hypercycles & lipids |
+
+---
 
 ### 1. Ramsey $R(5,5)$ & Extremal Graph Topology
 - **Bi-Circulant Möbius Construction in $K_{43}$:** Breaking of the 9 cyclic symmetry orbits via asymmetric ring coupling ($N_1 = 21, N_2 = 22$) governed by 32 control genes.
