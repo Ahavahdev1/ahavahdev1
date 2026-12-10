@@ -1,17 +1,17 @@
 # 🌌 Bruno Loureiro Desidera (Ahavahdev1)
 ### Autonomous AI Systems Architect & Computational Frontier Researcher
-**Quantum-Inspired Optimization (QIO) • Non-Equilibrium Physics • Autonomous Cognitive Kernels**
+**Quantum-Inspired Optimization (QIO) • Non-Equilibrium Physics • Formal Verification & Autonomous Kernels**
 
 ---
 
 ## 🧬 Overview
-Systems architect and computational researcher specializing in the intersection of Next-Generation Artificial Intelligence, Statistical Physics / Quantum Gravity, and High-Reliability Critical Systems. 
+Systems architect and computational researcher specializing in the intersection of Next-Generation Artificial Intelligence, Statistical Physics, Formal Verification, and High-Reliability Critical Systems. 
 
-Developer of the **MEA (Modular Evolution Agent)** architecture suite — an original ecosystem exploring self-healing holographic memory models, extremal graph optimizers for Ramsey theory, and autonomous code orchestration applied to legacy modernization (COBOL) and autonomous industrial infrastructures.
+Developer of the **MEA (Modular Evolution Agent)** architecture suite — an original ecosystem exploring self-healing holographic memory models, extremal graph optimizers for Ramsey theory, automated program repair benchmarks, and deterministic sub-microsecond intrusion detection.
 
 ---
 
-🔬 MEA Core: Research Tracks & Breakthroughs
+## 🔬 MEA Core: Research Tracks & Breakthroughs
 
 The MEA Core architecture bridges native-machine performance execution with heuristic algorithms inspired by complex systems physics:
 
@@ -20,8 +20,6 @@ The MEA Core architecture bridges native-machine performance execution with heur
 | **Bi-Circulant Möbius**<br>Construction in $K_{43}$ ($N_1=21, N_2=22$) | **Modern Dense Hopfield**<br>Log-Sum-Exp Attention mechanisms | **Schwinger String Breaking**<br>1D Confinement & vacuum creation |
 | **Parallel Tempering**<br>Glassy-space over 962k cliques | **Gauge Symmetry Repair**<br>Robust attractor dynamics | **Dissipative Adaptation**<br>England’s non-linear polymers |
 | **$K_{43}$ Plateau Breaks**<br>Stochastic gene mapping | **Q-RAG Spectral Vaccine**<br>High-entropy query recovery | **Autocatalytic RAF Nets**<br>Eigen's hypercycles & lipids |
-
----
 
 ### 1. Ramsey $R(5,5)$ & Extremal Graph Topology
 - **Bi-Circulant Möbius Construction in $K_{43}$:** Breaking of the 9 cyclic symmetry orbits via asymmetric ring coupling ($N_1 = 21, N_2 = 22$) governed by 32 control genes.
@@ -40,15 +38,26 @@ The MEA Core architecture bridges native-machine performance execution with heur
 
 ---
 
-## 🛠️ Featured Repositories & Projects
+## 🛠️ Featured Repositories & Research Portfolios
 
+### Core Systems & Enterprise Infrastructure
 | Repository | Description | Stack |
 | :--- | :--- | :--- |
-| **MEA-Modular-Evolution-Agent** | Core autonomous agent framework featuring mutation, adaptation, and inference engines. | Python, Numba, JIT |
-| **MEA-Holographic-Memory** | Associative memory system grounded in quantum physics and energy-based networks. | Python, NumPy, Physics |
-| **mea-enterprise-kernel** | Enterprise-grade kernel for governance, resilience, and sub-agent orchestration. | Python, AsyncIO, IPC |
-| **cobol-banking-system** | Legacy banking modernization platform driven by Spec+Test autonomous agent workflows. | COBOL, Python, Automated QA |
-| **Autonomous-Industrial-Infrastructure** | Autonomous orchestration framework for industrial and pharmaceutical process control. | Python, Distributed Systems |
+| **[MEA-Modular-Evolution-Agent](https://github.com/Ahavahdev1/MEA-Modular-Evolution-Agent)** | Core autonomous agent framework featuring mutation, adaptation, and inference engines. | Python, Numba, JIT |
+| **[MEA-Holographic-Memory](https://github.com/Ahavahdev1/MEA-Holographic-Memory)** | Associative memory system grounded in quantum physics and energy-based networks. | Python, NumPy, Physics |
+| **[mea-enterprise-kernel](https://github.com/Ahavahdev1/mea-enterprise-kernel)** | Enterprise-grade kernel for governance, resilience, and sub-agent orchestration. | Python, AsyncIO, IPC |
+| **[cobol-banking-system](https://github.com/Ahavahdev1/cobol-banking-system)** | Legacy banking modernization platform driven by Spec+Test autonomous agent workflows. | COBOL, Python, Automated QA |
+| **[Autonomous-Industrial-Infrastructure](https://github.com/Ahavahdev1/Autonomous-Industrial-Infrastructure)** | Autonomous orchestration framework for industrial and pharmaceutical process control. | Python, Distributed Systems |
+
+### Advanced Verification, Benchmarks & Specialized Engines
+| Repository | Description | Stack |
+| :--- | :--- | :--- |
+| **[mea-quixbugs-benchmark](https://github.com/Ahavahdev1/mea-quixbugs-benchmark)** | Rigorous algorithmic benchmark suite for evaluating autonomous program repair and semantic correctness. | Python, Automated Evaluation |
+| **[mea-repair-eval](https://github.com/Ahavahdev1/mea-repair-eval)** | Evaluation harness for automated program repair (APR) metrics, patch validation, and regression testing. | Python, CI/CD, Testing |
+| **[mea-verification-suite](https://github.com/Ahavahdev1/mea-verification-suite)** | Formal verification and mathematical assert pipeline for critical kernel operations. | Python, Formal Methods |
+| **[eon-quantum-grid-challenge](https://github.com/Ahavahdev1/eon-quantum-grid-challenge)** | Quantum-inspired optimization protocols applied to complex power/grid routing matrices [3.1.2]. | Python, QIO, Graph Theory |
+| **[MEA-Zero-Allucination](https://github.com/Ahavahdev1/MEA-Zero-Allucination)** | Constrained decoding and semantic anchoring layer designed to enforce strict truth bounds in LLM outputs. | Python, NLP, Constrained Inference |
+| **[mea-can-ids](https://github.com/Ahavahdev1/mea-can-ids)** | Sub-microsecond multivariate intrusion detection system (IDS) engineered for Controller Area Networks (CAN). | C/C++, Embedded Systems, Security |
 
 ---
 
@@ -56,8 +65,8 @@ The MEA Core architecture bridges native-machine performance execution with heur
 
 - **Languages:** Python (C-Extensions / Numba), C/C++, COBOL, Bash, SQL
 - **Algorithms:** Parallel Tempering, Simulated/Quantum Annealing, QUBO/Ising, Micro-GA, 2-Opt Quench
-- **Modeling:** Dense Hopfield Networks, Transformer Attention Mechanisms, Cellular Automata
-- **Infrastructure & Data:** Git, Linux Core, High-Performance JIT Compilation, Vector Stores, Low-Latency Pipelines
+- **Modelagem & Verificação:** Dense Hopfield Networks, Transformer Attention, Formal Assertion Pipelines, Constrained Decoding
+- **Infrastructure & Security:** Git, Linux Core, Low-Latency Real-Time Pipelines, Vector Stores, Embedded CAN Protocols
 - **Foundations:** Harvard CS50 Certified, Non-Equilibrium Statistical Physics
 
 ---
