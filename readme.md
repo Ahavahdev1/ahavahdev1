@@ -1,13 +1,22 @@
 # 🌌 Bruno Loureiro Desidera (Ahavahdev1)
-### Autonomous AI Systems Architect & Computational Frontier Researcher
-**Quantum-Inspired Optimization (QIO) • Non-Equilibrium Physics • Formal Verification & Autonomous Kernels**
+### Mission-Critical Systems Architect | Computational Biophysics & Combinatorial Optimization
+**Quantum-Inspired Optimization (QIO) • In Silico Drug Discovery • Non-Equilibrium Physics • Formal Verification**
 
 ---
 
 ## 🧬 Overview
-Systems architect and computational researcher specializing in the intersection of Next-Generation Artificial Intelligence, Statistical Physics, Formal Verification, and High-Reliability Critical Systems. 
+Systems architect and computational researcher specializing in the intersection of **High-Performance Computing (Numba/LLVM, C/C++)**, **Quantum-Inspired Combinatorial Optimization**, **Computational Biophysics**, and **Formal Verification**. 
 
-Developer of the **MEA (Modular Evolution Agent)** architecture suite — an original ecosystem exploring self-healing holographic memory models, extremal graph optimizers for Ramsey theory, automated program repair benchmarks, and deterministic sub-microsecond intrusion detection.
+Developer of the **MEA (Modular Evolution Agent)** architecture suite — an original ecosystem bridging native-CPU sparse matrix annealers (`CSR`), in silico drug discovery & ADMET pipelines, self-healing holographic memory models, extremal graph optimizers for Ramsey theory, automated program repair benchmarks, and deterministic sub-microsecond intrusion detection.
+
+---
+
+## 🏆 Flagship Audited Projects (Computational Biophysics & Q4Bio)
+
+| Repository | Domain & Core Architecture | Audited Highlights | Stack |
+| :--- | :--- | :--- | :--- |
+| **[quantum-inspired-metabolism-audit](https://github.com)** | **CYP450 Site-of-Metabolism (Wellcome Leap Q4Bio Thrust D PoC)**<br>Numba/LLVM CSR QUBO annealer coupled with 3D catalytic pocket accessibility (SASA) & Boltzmann sampling at 310 K. | • **100% Top-2 SoM Recall** ($N=13$ panel; recovers C7 on *S-Warfarin* PDB `1OG5`)<br>• **0.322 kcal/mol** canonical HLM MAE & **56.36 ms** E2E latency<br>• Open Zero-Trust CLI verifier (`verify_empirically.py`) & live sandbox | Python, Numba/LLVM, QUBO/CSR, Biophysics |
+| **[hybrid-peptidomimetics-alzheimer](https://github.com)** | **In Silico Tau Aggregation Disruptors & ADMET Profiler**<br>Thermodynamic screening, proteolytic serum stability ($\sigma_{\text{serum}}$), and automated ThT/4PL wet-lab kinetics pipeline targeting Tau PHF6 cores. | • Identified **`Ac-PGRGRG-NH2`** ($\Delta\text{Window} = 58.53$, zero dibasic cleavage sites)<br>• Full Fmoc SPPS synthesis & ThT/CD/TEM wet-lab validation roadmap<br>• Released as **Defensive Prior Art (0% Royalties)** with SHA-256 manifest | Python, ADMET, LaTeX, Biophysics |
 
 ---
 
@@ -41,6 +50,7 @@ The MEA Core architecture bridges native-machine performance execution with heur
 ## 🛠️ Featured Repositories & Research Portfolios
 
 ### Core Systems & Enterprise Infrastructure
+
 | Repository | Description | Stack |
 | :--- | :--- | :--- |
 | **[MEA-Modular-Evolution-Agent](https://github.com/Ahavahdev1/MEA-Modular-Evolution-Agent)** | Core autonomous agent framework featuring mutation, adaptation, and inference engines. | Python, Numba, JIT |
@@ -50,12 +60,13 @@ The MEA Core architecture bridges native-machine performance execution with heur
 | **[Autonomous-Industrial-Infrastructure](https://github.com/Ahavahdev1/Autonomous-Industrial-Infrastructure)** | Autonomous orchestration framework for industrial and pharmaceutical process control. | Python, Distributed Systems |
 
 ### Advanced Verification, Benchmarks & Specialized Engines
+
 | Repository | Description | Stack |
 | :--- | :--- | :--- |
-| **[mea-quixbugs-benchmark](https://github.com/Ahavahdev1/mea-quixbugs-benchmark)** | Rigorous algorithmic benchmark suite for evaluating autonomous program repair and semantic correctness. | Python, Automated Evaluation |
+| **[mea-quixbugs-benchmark](https://github.com/Ahavahdev1/mea-quixbugs-benchmark)** | Deterministic pure-CPU AST program repair benchmark (< 30 ms cycle, `sys.addaudithook` sandbox, static type preservation). | Python, AST, Automated Evaluation |
 | **[mea-repair-eval](https://github.com/Ahavahdev1/mea-repair-eval)** | Evaluation harness for automated program repair (APR) metrics, patch validation, and regression testing. | Python, CI/CD, Testing |
 | **[mea-verification-suite](https://github.com/Ahavahdev1/mea-verification-suite)** | Formal verification and mathematical assert pipeline for critical kernel operations. | Python, Formal Methods |
-| **[eon-quantum-grid-challenge](https://github.com/Ahavahdev1/eon-quantum-grid-challenge)** | Quantum-inspired optimization protocols applied to complex power/grid routing matrices [3.1.2]. | Python, QIO, Graph Theory |
+| **[eon-quantum-grid-challenge](https://github.com/Ahavahdev1/eon-quantum-grid-challenge)** | Quantum-inspired optimization protocols applied to complex power/grid routing matrices. | Python, QIO, Graph Theory |
 | **[MEA-Zero-Allucination](https://github.com/Ahavahdev1/MEA-Zero-Allucination)** | Constrained decoding and semantic anchoring layer designed to enforce strict truth bounds in LLM outputs. | Python, NLP, Constrained Inference |
 | **[mea-can-ids](https://github.com/Ahavahdev1/mea-can-ids)** | Sub-microsecond multivariate intrusion detection system (IDS) engineered for Controller Area Networks (CAN). | C/C++, Embedded Systems, Security |
 
@@ -64,9 +75,10 @@ The MEA Core architecture bridges native-machine performance execution with heur
 ## 💻 Technical Arsenal & Tooling
 
 - **Languages:** Python (C-Extensions / Numba), C/C++, COBOL, Bash, SQL
-- **Algorithms:** Parallel Tempering, Simulated/Quantum Annealing, QUBO/Ising, Micro-GA, 2-Opt Quench
-- **Modelagem & Verificação:** Dense Hopfield Networks, Transformer Attention, Formal Assertion Pipelines, Constrained Decoding
-- **Infrastructure & Security:** Git, Linux Core, Low-Latency Real-Time Pipelines, Vector Stores, Embedded CAN Protocols
+- **Algorithms:** Parallel Tempering, Simulated/Quantum Annealing, QUBO/Ising (CSR Sparse Kernels), Micro-GA, 2-Opt Quench
+- **Biophysics & Modeling:** In Silico ADMET, 3D Cavity Sterics (SASA), Boltzmann Ensemble Sampling, Dense Hopfield Networks, Transformer Attention
+- **Verification & Security:** Formal Assertion Pipelines, Constrained Decoding, AST Program Synthesis, `sys.addaudithook` Sandboxing, Embedded CAN Protocols
+- **Infrastructure:** Git, Linux Core, Low-Latency Real-Time Pipelines, Vector Stores
 - **Foundations:** Harvard CS50 Certified, Non-Equilibrium Statistical Physics
 
 ---
@@ -83,8 +95,8 @@ The MEA Core architecture bridges native-machine performance execution with heur
 ## 🌐 Connect
 
 <div align="center">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+<a href="https://linkedin.com" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://github.io" target="_blank"><img src="https://shields.io" alt="Portfolio" /></a>
 <img src="https://img.shields.io/badge/Certification-CS50x-black?style=for-the-badge&logo=academia" alt="CS50" />
 
 > *"The complexity of nature is not an obstacle to computation; it is its specification."*
