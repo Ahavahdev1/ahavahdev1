@@ -2,8 +2,8 @@
 
 # Bruno Loureiro Desidera (`Ahavahdev1`)
 
-**Computational Systems Architect & Applied Optimization / Security Engineer**  
-`Numba/LLVM & C/C++ High-Throughput Solvers` • `L7 API Security & PQC` • `QUBO/Ising Heuristics` • `Formal Verification`
+**Computational Systems Architect & Applied Optimization / Security / AI Engineer**  
+`Numba/LLVM & C/C++ High-Throughput Solvers` • `L7 API Security & PQC` • `Fail-Closed AI Grounding` • `QUBO/Ising Heuristics`
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](SEU_LINK_LINKEDIN)
 [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:SEU_EMAIL)
@@ -17,9 +17,12 @@
 
 ## Overview
 
-I design deterministic verification harnesses, low-latency combinatorial solvers, and production security middleware under the **MEA (Modular Evolution Agent)** ecosystem.
+I design deterministic verification harnesses, low-latency combinatorial solvers, and fault-resilient security and AI architectures under the **MEA (Modular Evolution Agent)** ecosystem.
 
-My engineering focus spans **high-throughput numerical computing** (Numba/LLVM JIT, Compressed Sparse Row kernels, L3 cache-aware thread pinning), **deterministic L7 API security** (recursive payload deobfuscation, contract anti-tampering, and lattice-based post-quantum envelopes), and **rigorous empirical validation** (zero-trust CLI verifiers, exact brute-force sanity checks, and Spec+Test pipelines).
+My engineering work focuses on three core pillars:
+1. **High-Throughput Numerical Optimization:** Numba/LLVM JIT, Compressed Sparse Row (CSR) QUBO/Ising solvers, and L3 cache-aware thread pinning.
+2. **Deterministic L7 API Security & PQC:** Recursive payload deobfuscation, strict contract anti-tampering, and lattice-based post-quantum envelopes (`Kyber / ML-KEM + AES-256-GCM`).
+3. **Fail-Closed AI Grounding:** Pre-inference `OWASP LLM01` guardrails, Dense Hopfield / Spectral Q-RAG memory attractors, and resonance-gated constrained decoding.
 
 ---
 
@@ -27,27 +30,27 @@ My engineering focus spans **high-throughput numerical computing** (Numba/LLVM J
 
 ```mermaid
 flowchart LR
-    A["Problem Spec & Payloads"] --> B
+    A["Inputs: Graphs, JSON Payloads & LLM Queries"] --> B
     subgraph B["Core Engines (Numba/LLVM & C/C++)"]
         B1["CSR QUBO / Ising Annealer"]
-        B2["L7 Lexical & PQC Engine"]
-        B3["Constrained LLM Decoding"]
+        B2["L7 Lexical & Kyber PQC Engine"]
+        B3["Dense Hopfield & Spectral Q-RAG"]
     end
     B --> C
-    subgraph C["Verification & Resilience"]
+    subgraph C["Verification & Resilience Layer"]
         C1["Brute-Force & Baseline Audits"]
-        C2["Fail-Open 250ms & Spec+Test"]
-        C3["SHA256 Audit Bundles"]
+        C2["Fail-Open 250ms & Fail-Closed Gate"]
+        C3["Spec+Test & SHA256 Audit Bundles"]
     end
-    C --> D["Applied Systems"]
+    C --> D["Live & Applied Systems"]
     D --> D1["CYP450 Q4Bio Thrust D"]
-    D --> D2["MEA.GUARD (L7 WAF + Kyber)"]
-    D --> D3["COBOL APR, CAN IDS & 1M-Qubits"]
+    D --> D2["MEA.GUARD (L7 WAF + PQC)"]
+    D --> D3["MEA Zero-Hallucination Gateway"]
 ```
 
 ---
 
-## Featured Flagship Systems
+## Featured Flagship Systems (Live & Testable)
 
 ### 1. 🔬 [CYP450 Site-of-Metabolism QUBO & Steric Pipeline (Thrust D PoC)](https://github.com/Ahavahdev1/quantum-inspired-metabolism-audit)
 *Classical conformational/kinetic integration targeting Wellcome Leap Q4Bio 2.0 Thrust D (explicitly scoped outside Thrust Q electronic active-space claims).*
@@ -77,15 +80,36 @@ flowchart LR
 ### 2. 🛡️ [MEA.GUARD — Deterministic L7 API Security & Post-Quantum Envelope](https://mea-web-sec-2-0.onrender.com/index.html)
 *Application-layer (L7) inspection middleware and In-VPC sidecar protecting JSON APIs against payload evasion, financial tampering, and Harvest-Now-Decrypt-Later threats.*
 
-- **Live Showcase:** [mea-web-sec-2-0.onrender.com](https://mea-web-sec-2-0.onrender.com/index.html) *(Closed-source commercial engine / architecture demo)*
+- **Live Demo:** [mea-web-sec-2-0.onrender.com](https://mea-web-sec-2-0.onrender.com/index.html)
 - **Sub-Millisecond Deterministic Engine (`~0.25 ms` CPU core / `~1 ms` In-VPC sidecar):**
-  - **Recursive L7 Deobfuscation:** Unwraps multi-layer URL, Hex, overlong UTF-8, HTML entities, NFKC, SQL comments, and shell escapes prior to route execution—mitigating SQLi, XSS, RCE, SSRF (octal/hex/decimal/IPv6-mapped), SSTI, and NoSQLi.
+  - **Recursive L7 Deobfuscation:** Unwraps multi-layer URL, Hex, overlong UTF-8, HTML entities, NFKC, SQL comments, and shell escapes prior to route execution—neutralizing SQLi, XSS, RCE, SSRF (octal/hex/decimal/IPv6-mapped), SSTI, and NoSQLi.
   - **Contract Integrity & Anti-Tampering:** Enforces strict typing on checkout/payment payloads—blocking negative/zero amounts, `NaN`/`Infinity`, numeric overflow (`> 1e15`), duplicate JSON keys, JSON bombs (depth `> 30`), HTTP Request Smuggling, and HPP.
-  - **Post-Quantum Double Envelope (E2E):** Combines **CRYSTALS-Kyber (`ML-KEM`)** lattice key encapsulation with **AES-256-GCM** (`/api/v1/pqc/handshake` & `/api/v1/inspect-pqc`) inside TLS 1.3 for backend-to-backend secrecy.
-  - **Availability & Privacy by Design:** Enforces an asynchronous **`250 ms` Fail-Open Watchdog** (zero checkout interruption on transport glitches) plus local LGPD field masking (`password`, `cvv`, `token`) before SaaS inspection—or zero data egress in Docker In-VPC sidecar mode.
+  - **Post-Quantum Double Envelope (E2E):** Combines **CRYSTALS-Kyber (`ML-KEM`)** lattice key encapsulation with **AES-256-GCM** (`/api/v1/pqc/handshake` & `/api/v1/inspect-pqc`) inside TLS 1.3.
+  - **Availability & Privacy by Design:** Asynchronous **`250 ms` Fail-Open Watchdog** (zero request blocking on transport glitches) plus local LGPD field masking (`password`, `cvv`, `token`) or zero payload egress in Docker In-VPC sidecar mode.
 
-> **⚠️ Infrastructure Notice (Render Free-Tier Cold Start):**  
-> Both live demos ([`mea-web-sec-2-0.onrender.com`](https://mea-web-sec-2-0.onrender.com/index.html) and [`mea-q4bio-69vr.onrender.com`](https://mea-q4bio-69vr.onrender.com)) are hosted on Render free-tier containers without persistent keep-alive. After 15 minutes of inactivity, **the initial page load / first request may take ~30–50 seconds** to wake up the container before returning normal sub-millisecond/millisecond responses.
+---
+
+### 3. 🧠 [MEA Zero-Hallucination — Fail-Closed AI Gateway & Spectral Q-RAG](https://ahavahdev1.github.io/Zero-Hallucination-UI/)
+*OpenAI-SDK-compatible reverse proxy that intercepts prompt injections and enforces deterministic vault-grounding before returning LLM responses (`~15 ms` validation overhead).*
+
+- **Live Interactive Playground:** [ahavahdev1.github.io/Zero-Hallucination-UI](https://ahavahdev1.github.io/Zero-Hallucination-UI/) • **Frontend Repo:** [`Zero-Hallucination-UI`](https://github.com/Ahavahdev1/Zero-Hallucination-UI)
+- **3-Layer Deterministic Pipeline:**
+  1. **`OWASP LLM01` Pre-Inference Containment:** Detects prompt injection, system hijacking, and context-override jailbreaks before spending model tokens.
+  2. **Dense Hopfield & Spectral Q-RAG Retrieval:** Maps queries against the anchored knowledge vault using Log-Sum-Exp energy attractors and spectral filtering under noisy inputs.
+  3. **Fail-Closed Constrained Decoding (`quantum_resonance_score`):** Measures response grounding against anchored sources; below the policy threshold (e.g., `≥ 58%`), generation is aborted with an auditable safe refusal (`HTTP 200 Safe Refusal`) instead of fabricating facts.
+- **Interoperability:** Drop-in replacement via `base_url` for OpenAI SDK clients, with native **HTTP 402 (`x402`)** Solana M2M protocol support for autonomous agents:
+
+```python
+from openai import OpenAI
+
+client = OpenAI(
+    base_url="https://zero-allucination-render.onrender.com/v1",
+    api_key="your_trial_key"  # Free trial keys available in the live Playground
+)
+```
+
+> **⚠️ Live Sandboxes & Render Cold-Start Notice:**  
+> All live backends ([`mea-q4bio-69vr.onrender.com`](https://mea-q4bio-69vr.onrender.com), [`mea-web-sec-2-0.onrender.com`](https://mea-web-sec-2-0.onrender.com/index.html), and [`zero-allucination-render.onrender.com`](https://zero-allucination-render.onrender.com/v1)) run on Render free-tier containers without persistent keep-alive and are free to test. After 15 minutes of inactivity, **the initial request / page load takes ~30–50 seconds** to wake up the container before serving normal sub-ms/ms latency.
 
 ---
 
@@ -102,9 +126,9 @@ flowchart LR
 ### 2. Autonomous Agents, Verification & Critical Systems
 | Repository | Scope & Technical Focus | Stack |
 | :--- | :--- | :--- |
+| [**Zero-Hallucination-UI**](https://github.com/Ahavahdev1/Zero-Hallucination-UI) | Interactive playground and client UI for the Fail-Closed Q-RAG & Hopfield AI Gateway. | `HTML` `JavaScript` `OpenAI SDK` |
 | [**MEA-Modular-Evolution-Agent-**](https://github.com/Ahavahdev1/MEA-Modular-Evolution-Agent-) | Core autonomous agent runtime featuring JIT-accelerated adaptation and inference modules. | `Python` `Numba` `JIT` |
 | [**mea-enterprise-kernel**](https://github.com/Ahavahdev1/mea-enterprise-kernel) | Enterprise orchestration kernel for IPC, sub-agent governance, and fault resilience. | `Python` `AsyncIO` `IPC` |
-| [**Zero-Hallucination-UI**](https://github.com/Ahavahdev1/Zero-Hallucination-UI) | Constrained decoding and semantic grounding layer for deterministic LLM output control. | `Python` `HTML` `NLP` |
 | [**mea-verification-suite**](https://github.com/Ahavahdev1/mea-verification-suite) | Mathematical assertion pipeline and invariant checks for critical kernel operations. | `Python` `Formal Methods` |
 | [**mea-quixbugs-benchmark**](https://github.com/Ahavahdev1/mea-quixbugs-benchmark) | Algorithmic benchmark suite evaluating automated program repair (APR) semantic correctness. | `Python` `Benchmarks` |
 | [**mea-repair-eval**](https://github.com/Ahavahdev1/mea-repair-eval) | Evaluation harness for patch validation, APR metrics, and regression testing. | `Python` `CI/CD` |
@@ -123,7 +147,7 @@ flowchart LR
    - Asymmetric bi-circulant Möbius ring constructions (`N₁ = 21`, `N₂ = 22`) exploring cyclic symmetry breaking over `962,598` potential 5-cliques.
    - Glassy-space Parallel Tempering heuristics targeting conflict minimization (`400` remaining conflicts / `99.958%` conflict-free clique rate in heuristic runs) and stochastic incidence mapping.
 2. **Energy-Based Associative Memory & Q-RAG**
-   - Unifying scaled Log-Sum-Exp attention with modern dense Hopfield attractors ([`MEA-Holographic-Memory`](https://github.com/Ahavahdev1/MEA-Holographic-Memory)).
+   - Unifying scaled Log-Sum-Exp attention with modern dense Hopfield attractors ([`MEA-Holographic-Memory`](https://github.com/Ahavahdev1/MEA-Holographic-Memory)), powering the retrieval layer of [`Zero-Hallucination-UI`](https://ahavahdev1.github.io/Zero-Hallucination-UI/).
    - Exploring spectral attractor stabilization under high-noise query corruption and adiabatic quenching phase diagrams.
 3. **Computational Statistical Physics & Protocellular Automata**
    - Lattice gauge simulations (1D Schwinger model under Dirichlet boundary conditions).
@@ -137,23 +161,23 @@ flowchart LR
 
 - **Core Systems & Performance:** Python (Numba/LLVM JIT, C-Extensions, CSR sparse kernels), C/C++, COBOL, Bash, SQL
 - **Security & Cryptography:** L7 Recursive Payload Inspection, Financial Anti-Tampering, CRYSTALS-Kyber (`ML-KEM`) + AES-256-GCM, Fail-Open Middleware, Embedded CAN IDS
-- **Optimization & Algorithms:** QUBO/Ising Annealing, Parallel Tempering, 2-Opt Quench, Micro-GA, Block-Wise Constraint Formulations
-- **Verification & AI Reliability:** Formal Assertion Pipelines, Spec+Test APR Harnesses, Constrained Decoding, Dense Hopfield Networks
+- **AI Reliability & Grounding:** OWASP LLM01 Guardrails, Dense Hopfield Networks, Spectral Q-RAG, Constrained Decoding, HTTP 402 (`x402`) Agent Protocol
+- **Optimization & Verification:** QUBO/Ising Annealing, Parallel Tempering, 2-Opt Quench, Formal Assertion Pipelines, Spec+Test APR Harnesses
 - **Infrastructure & Profiling:** Linux Core, Docker In-VPC Sidecars, CPU Thread Pinning / L3 Cache Optimization, AsyncIO/IPC, Git
 
 ---
 
 ## Collaborate & Verify
 
-- **Test the live Q4Bio solver locally:** Clone [`quantum-inspired-metabolism-audit`](https://github.com/Ahavahdev1/quantum-inspired-metabolism-audit) and run `python verify_empirically.py --brute-force` to audit QUBO energies against D-Wave Ocean CPU SA and exact `2^20` enumeration.
-- **Inspect the MEA.GUARD L7 & PQC architecture:** Explore the live interactive showcase at [`mea-web-sec-2-0.onrender.com`](https://mea-web-sec-2-0.onrender.com/index.html) *(allow ~30–50s on initial cold start)*.
+- **Test the Q4Bio solver locally:** Clone [`quantum-inspired-metabolism-audit`](https://github.com/Ahavahdev1/quantum-inspired-metabolism-audit) and run `python verify_empirically.py --brute-force` to audit QUBO energies against D-Wave Ocean CPU SA and exact `2^20` enumeration.
+- **Try the live Gateways (Free Sandboxes):** Test prompt-injection & hallucination blocking in [`Zero-Hallucination-UI`](https://ahavahdev1.github.io/Zero-Hallucination-UI/) or inspect the L7 + Kyber PQC showcase at [`mea-web-sec-2-0.onrender.com`](https://mea-web-sec-2-0.onrender.com/index.html) *(allow ~30–50s on initial Render cold start)*.
 - **Benchmark challenges & discussions:** Open an Issue or PR to compare exact MIP solvers (HiGHS/Gurobi), test OOD substrates, or discuss L7 security / Spec+Test verification workflows.
-- If you find these benchmarks or verification harnesses useful, consider **starring** the repositories you explore.
+- If you find these benchmarks, gateways, or verification harnesses useful, consider **starring** the repositories you explore.
 
 ---
 
 <div align="center">
 
-*1,570+ GitHub contributions over the past year across optimization solvers, L7 security architecture, and formal verification harnesses.*
+*1,570+ GitHub contributions over the past year across optimization solvers, L7/PQC security, and Fail-Closed AI verification systems.*
 
 </div>
