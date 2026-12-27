@@ -5,7 +5,7 @@
 **Computational Systems Architect — Applied Optimization, Security & Legacy Modernization**  
 `Numba/LLVM, Go & C/C++ High-Throughput Solvers` • `L7 API Security & PQC` • `Fail-Closed AI Grounding` • `Deterministic COBOL→Go`
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)]([SEU_LINK_LINKEDIN](https://www.linkedin.com/in/bruno-loureiro-69747728/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)]([SEU_LINK_LINKEDIN](https://www.linkedin.com/in/bruno-loureiro-69747728/))
 [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white)](brunodesidera@hotmail.com)
 [![Harvard CS50](https://img.shields.io/badge/Harvard-CS50%20Certified-A51C30?style=flat-square)](https://cs50.harvard.edu/certificates/c50dface-93d3-4b70-82d3-e349ab43fb99.pdf)
 
