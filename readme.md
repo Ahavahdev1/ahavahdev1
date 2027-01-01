@@ -49,11 +49,12 @@ flowchart LR
     D --> D2["COBOL + IMS DL/I -> Go PoC"]
     D --> D3["MEA.GUARD (L7 WAF + PQC)"]
     D --> D4["MEA Zero-Hallucination Gateway"]
+    D --> D5["QOBLIB 07-MIS (PR #141)"]
 ```
 
 ---
 
-## Featured Systems (Live & Reproducible)
+## Featured Systems & Benchmarks (Live & Reproducible)
 
 ### 1. 🔬 [CYP450 Site-of-Metabolism QUBO & Steric Pipeline (Thrust D PoC)](https://github.com/Ahavahdev1/quantum-inspired-metabolism-audit)
 *Classical conformational/kinetic integration targeting Wellcome Leap Q4Bio 2.0 Thrust D (explicitly scoped as a classical quantum-inspired solver, outside Thrust Q electronic active-space claims).*
@@ -130,11 +131,24 @@ client = OpenAI(
 
 ---
 
+### 5. ⚡ [QOBLIB `07-independentset` — MEA Annealer v15.1 CPU-Only Submission (`PR #141`)](https://github.com/ZIB-AOPT/QOBLIB/pull/141)
+*Full 50-instance CPU-only submission to ZIB-AOPT's Quantum Optimization Benchmarking Library (`07-independentset/submissions/20261231_MEA_Desidera`) using `MEA Annealer Engine v15.1` (LLVM-compiled Python 3.11 + Numba parallel CPU).*
+
+- **PR & Fork:** [`ZIB-AOPT/QOBLIB#141`](https://github.com/ZIB-AOPT/QOBLIB/pull/141) (Open, `2/2` CI checks passed ✅) • **Fork:** [`Ahavahdev1/QOBLIB`](https://github.com/Ahavahdev1/QOBLIB)
+- **Solver Method:** Edge-penalized Ising formulation (`P = 1.15`), hybrid cosine-exponential cooling (`T0 = 1.2`), greedy feasibility repair, `(1,2)`-swap, and reservoir-sampled dynamic local search.
+- **Hardware & Runtime:** AMD Ryzen laptop CPU (16 logical threads, 24 GB DDR4-3200, Windows 11) — **3 independent multi-threaded CPU seeds per instance** with **`~0.02 s` to `~1.22 s`** mean runtime per run.
+- **Validated Results:**
+  - **`50/50` Feasible Solutions:** Verified locally via `check_stableset` & `misc/ci/check_submission.py` (`Overall: OK`) and upstream QOBLIB CI (`✅ All checks passed`).
+  - **`38/50` Official BKV Matches:** Matches best-known values on challenging instances including `keller6 = 59`, `sorrell4 = 24`, `p_hat1500-3 = 94`, `hamming10-4 = 40`, `socfb-haverford76 = 282`, and `R_500_005_1 = 91`.
+
+---
+
 ## Selected Repositories & Engineering Tracks
 
 ### 1. Combinatorial Solvers, QIO & Computational Bio
 | Repository | Scope & Technical Focus | Stack |
 | :--- | :--- | :--- |
+| [**QOBLIB**](https://github.com/Ahavahdev1/QOBLIB) | Fork & upstream [`PR #141`](https://github.com/ZIB-AOPT/QOBLIB/pull/141): `MEA Annealer v15.1` CPU-only submission on `07-independentset` (`50/50` feasible, `38/50` BKV). | `Python` `Numba/LLVM` `Ising/MIS` |
 | [**quantum-inspired-metabolism-audit**](https://github.com/Ahavahdev1/quantum-inspired-metabolism-audit) | CYP450 SoM QUBO + 3D steric pipeline with live verifier, benchmarks, and ablation studies. | `Python` `Numba/LLVM` `CSR` |
 | [**1M-qubits**](https://github.com/Ahavahdev1/1M-qubits) | Large-scale classical QUBO/Ising solver architectures and sparse-matrix heuristic scaling experiments. | `Python` `QIO` |
 | [**hybrid-peptidomimetics-alzheimer**](https://github.com/Ahavahdev1/hybrid-peptidomimetics-alzheimer) | Computational modeling of hybrid peptidomimetic candidates targeting Alzheimer's pathways. | `Python` `CompBio` |
@@ -188,6 +202,7 @@ client = OpenAI(
 
 ## Collaborate & Verify
 
+- **Inspect the QOBLIB `07-independentset` submission:** Review [`ZIB-AOPT/QOBLIB#141`](https://github.com/ZIB-AOPT/QOBLIB/pull/141) or validate `07-independentset/submissions/20261231_MEA_Desidera` from [`Ahavahdev1/QOBLIB`](https://github.com/Ahavahdev1/QOBLIB) using `misc/ci/check_submission.py`.
 - **Reproduce the IMS DL/I Go PoC (< 1s):** Clone [`_public_ims_dli_poc`](https://github.com/Ahavahdev1/_public_ims_dli_poc) and run `cd ims_dli_poc && go test -v -run TestIMS008 && go run .`.
 - **Audit the Q4Bio solver locally:** Clone [`quantum-inspired-metabolism-audit`](https://github.com/Ahavahdev1/quantum-inspired-metabolism-audit) and run `python verify_empirically.py --brute-force` to audit QUBO energies against D-Wave Ocean CPU SA and exact `2^20` enumeration.
 - **Try the live demos:** Test prompt-injection & hallucination blocking in [`Zero-Hallucination-UI`](https://ahavahdev1.github.io/Zero-Hallucination-UI/) or inspect the L7 + Kyber PQC showcase at [`mea-web-sec-2-0.onrender.com`](https://mea-web-sec-2-0.onrender.com/index.html) *(allow ~30–50s on initial wake-up)*.
